@@ -1,0 +1,40 @@
+WAVES IN THE TEAM MAP  /  Unity 6000.5.10f1
+
+Open Assets/_Recovery/Main.unity from the full project. Press Play, click
+the Game view and press Enter or click Start. WaveArena is already in the
+scene. Importing a separate Waves package can duplicate the scripts.
+
+Move with WASD, aim with the mouse, hold left click to shoot, press R to
+reload and Esc to pause. You start with a rifle. After a defeat, press
+Enter or use the restart button to return to the menu with full health.
+
+What to check
+1. Wave one has three Walkers. Wave two has four enemies and wave three
+   has five. The counter includes enemies still waiting to spawn.
+2. The next wave starts five seconds after the last kill. The blue gate
+   near your starting position stays locked during both breaks.
+3. After wave three, the bars turn off and the light turns green. Follow
+   the HUD direction and distance back to the gate. The entrance faces
+   the east aisle. Walk through it to enter BossFight with your current
+   player, weapon and HUD.
+
+Scene setup
+The WaveArena instance in Main positions four spawn markers on the
+existing NavMesh. Expand it in the Hierarchy to move them. Keep them
+on connected walkable ground away from obstacles. The three original
+placed enemies are inactive to prevent extra enemies outside the waves.
+
+Select the Wave1, Wave2 and Wave3 assets under Assets/Waves/WaveS to edit
+enemy lists, spawn intervals and breaks. Each list entry spawns one enemy.
+WaveManager listens to each enemy's Health.onDeath event. WaveScreen
+handles the menu, wave counter, pause and portal directions.
+
+Both existing portal objects are assigned to WaveManager in Main. They
+stay inactive until the last kill. The first entry is the HUD target.
+SupplyGate listens to gameCompleted and pulses the bars with the Charge
+property in Barrier.shadergraph until the gate opens. The existing
+LevelTrigger and LevelManager handle the transition. Keep Main followed
+by BossFight in the enabled build scenes.
+
+The separate WaveTest scene is the earlier demo. In a setup without boss
+portals, the gate opens after wave one and the final wave shows victory.
