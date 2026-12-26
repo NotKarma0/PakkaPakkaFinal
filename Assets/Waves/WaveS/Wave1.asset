@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Wave1
   m_EditorClassIdentifier: Assembly-CSharp::WaveConfig
   enemies:
-  - {fileID: 31499785295281232, guid: 0d60e309ce05dbe47a2ab506d2359db0, type: 3}
-  - {fileID: 31499785295281232, guid: 0d60e309ce05dbe47a2ab506d2359db0, type: 3}
-  - {fileID: 31499785295281232, guid: 0d60e309ce05dbe47a2ab506d2359db0, type: 3}
+  - {fileID: 31499785295281232, guid: eb10ff1c4bcfe854d98f0935f169a2d7, type: 3}
+  - {fileID: 31499785295281232, guid: eb10ff1c4bcfe854d98f0935f169a2d7, type: 3}
+  - {fileID: 31499785295281232, guid: eb10ff1c4bcfe854d98f0935f169a2d7, type: 3}
   spawnInterval: 1.5
   breakSeconds: 5

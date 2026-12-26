@@ -192,24 +192,9 @@ public class ZombieAI : MonoBehaviour
                 animator.SetTrigger("Attack");
         }
 
-        if (zombieType == ZombieType.Spitter)
-        {
-            yield return new WaitForSeconds(0.8f);
-
-            if (!isDead && isAttacking)
-                ApplyAttackHit();
-
-            yield return new WaitForSeconds(
-                Mathf.Max(0.1f, attackDuration - 0.8f)
-            );
-        }
-        else
-        {
-            yield return new WaitForSeconds(
-                Mathf.Max(0.1f, attackDuration)
-            );
-        }
-
+        yield return new WaitForSeconds(
+    Mathf.Max(0.1f, attackDuration)
+);
         isAttacking = false;
 
         if (!isDead && agent != null && agent.enabled && agent.isOnNavMesh)
